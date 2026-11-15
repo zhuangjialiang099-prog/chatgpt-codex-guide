@@ -4,7 +4,7 @@
 
 ## 适用订单与使用范围
 
-本教程适用于 GPT-DUO Claude Max 20x 免KYC独享成品号。该商品由客服人工交付，订阅周期为一个月。原账号充值订单请看对应商品的办理说明。 [Max 20x 成品号](https://www.gpt-duo.com/products/claude-max-20x-no-kyc-exclusive-account-monthly)
+本教程适用于 GPT-DUO Claude Max 20x 免KYC独享成品号。标价 2480元，订阅周期为 1个月（标价核对日：2026年11月16日；购买前请再核对商品页）。该商品由客服人工交付独享成品账号：账号由老外现开现做，付款后需等待 1-2 天，交付的是一个新账号，直接登录使用，不是给买家自己的 Claude 账号充值。下单、查收或售后可加 QQ 群 392778385 咨询。原账号充值订单请看对应商品的办理说明。 [Max 20x 成品号](https://www.gpt-duo.com/products/claude-max-20x-no-kyc-exclusive-account-monthly)
 
 本教程适用于 Claude Code 的终端安装和登录排查。网页、桌面端、手机端、Cowork 及第三方应用的使用范围，以所购商品页和订单说明为准。
 
@@ -192,4 +192,6 @@ curl -fsSL https://claude.ai/install.cmd -o install.cmd && install.cmd && del in
 - **质保掉订阅。** 本次一个月订阅周期内掉订阅，按剩余订阅天数比例退款。
 - **不质保封号。** 账号被封禁不属于质保范围。
 
-联系售后时，请保留原订单，并提供相应的订阅状态或脱敏后的报错截图。
+联系售后时，请保留原订单，并提供相应的订阅状态或脱敏后的报错截图。需要客服协助时，请加 QQ 群 392778385，不要使用个人 QQ 联系。
+
+同系列教程：[Claude Pro 免KYC独享成品号使用教程](./claude-pro-no-kyc-exclusive-account.md) · [Claude Max 5x 免KYC独享成品号使用教程](./claude-max-5x-no-kyc-exclusive-account.md)

@@ -2,7 +2,9 @@
 
 面向个人用户，帮助你在订阅或升级前，先判断需要什么功能、遇到了哪种用量限制，以及等待还是付费更合适。本文以 Codex 使用场景为主；普通 Chat 对话的模型与消息限制须另查对应说明。
 
-**资料核实：2026-10-20。** 功能、价格与开放范围会变化，购买前请重新查看官方原文和本人账号。
+**资料核实：2026-10-20。** 功能、价格与开放范围会变化，购买前请重新查看官方原文和本人账号。官方 Codex／ChatGPT 规则仍以本节原核实日期和官方原文为准。
+
+**维护者商品核对：2026-11-16。** Claude Pro／Max 5x／Max 20x 免KYC独享成品号的标价、交付与售后说明已按 GPT-DUO 商品页同步；见下方「维护者商品说明」及对应教程。
 
 **维护者与商业关联：** 本指南由 GPT-Duo（AI DUO）维护。GPT-Duo 同时经营 AI 订阅相关服务；文中的 GPT-Duo 延伸阅读链接属于维护者自有资料，页面含商业商品信息。本仓库是独立维护的中文资料，不是 OpenAI 官方文档。
 
@@ -12,12 +14,29 @@
 | --- | --- |
 | [Codex 重置记录](docs/codex-reset-log.md) | 核对重置公告、完成声明、北京时间与账号适用边界。 |
 | [Claude Max／Ultra 改名与用量](docs/claude-max-ultra.md) | 核对原 Max20x 的新名称、五小时限制与自动核验。 |
+| [Claude Pro 免KYC独享成品号使用教程](docs/claude-pro-no-kyc-exclusive-account.md) | 完成 Pro 成品号的终端安装、网络排查、授权与售后核对。 |
 | [Claude Max 5x 免KYC独享成品号使用教程](docs/claude-max-5x-no-kyc-exclusive-account.md) | 完成 Max 5x 成品号的终端安装、网络排查、授权与售后核对。 |
 | [Max 20x 免KYC独享成品号使用教程](docs/claude-max-20x-no-kyc-exclusive-account.md) | 完成 Max 20x 成品号的终端安装、网络排查、授权与售后核对。 |
 | [Codex 用量上限排查](docs/codex-usage-limit.md) | 核对账号、限制、恢复时间与异常提示。 |
 | [ChatGPT Go／Plus 怎么选](docs/chatgpt-go-vs-plus.md) | 按实际任务、功能入口和用量需求比较。 |
 | [ChatGPT Images 2.6：GIF 与 GPT-Image-2.6 指南](docs/chatgpt-images-2-6.md) | 区分 Images 产品功能、Flare／Sunburst API 模型、GIF 用法与计费。资料核对：2026-11-06。 |
 | [GPT-6 Cyber 与 Daybreak Red](docs/gpt-6-cyber-daybreak-red.md) | 说明网络安全用途、Daybreak Red 准入和 API 访问边界；不是 GPT-6.2 Astra 传闻稿。资料核对：2026-11-06。 |
+
+## 维护者商品说明（GPT-DUO，核对日：2026-11-16）
+
+以下为维护者自有网站的在售 Claude 免KYC独享成品号标价与交付规则，应与文中官方美元套餐分开看。购买前请再核对对应商品页。
+
+| 商品 | 人民币标价 | 商品页 |
+| --- | --- | --- |
+| Claude Pro 免KYC独享成品号 | 349元／1个月 | [商品页](https://www.gpt-duo.com/products/claude-pro-no-kyc-exclusive-account-monthly) |
+| Claude Max 5x 免KYC独享成品号 | 1357元／1个月 | [商品页](https://www.gpt-duo.com/products/claude-max-5x-no-kyc-exclusive-account-monthly) |
+| Claude Max 20x 免KYC独享成品号 | 2480元／1个月 | [商品页](https://www.gpt-duo.com/products/claude-max-20x-no-kyc-exclusive-account-monthly) |
+
+三款均为客服人工交付的新账号：由老外现开现做，付款后需等待 1-2 天，直接登录交付账号使用，不是给买家现有 Claude 账号充值。咨询、查收与售后请加 QQ 群 392778385，不要使用个人 QQ 联系。
+
+Claude 原账号充值（如 Claude Pro、Max 5x 月卡代充）与成品号不同：下单后向客服提供 Organization ID 和订单号，可优先联系微信 LUOJ-H，或加入上述 QQ 群；须在北京时间 2026-09-15 前完成注册，并已通过官方 KYC，否则不售后、不退款。具体以对应商品页为准。
+
+ChatGPT 方面，**仅 ChatGPT Plus 菲区月卡**为自动发卡，并在本站 [兑换页](https://www.gpt-duo.com/redeem) 自助兑换；其余在售 ChatGPT／Claude／Grok 商品均为下单后联系客服办理。各商品人民币价格以商品页为准，本页不展开全部目录。
 
 ## 先用一分钟判断
 
@@ -149,6 +168,7 @@ Codex 的登录方式影响计费和权限：用 ChatGPT 登录，使用适用�
 
 | 资料核实日期 | 本次整理内容 |
 | --- | --- |
+| 2026-11-16 | 按 GPT-DUO 商品页同步 Claude 免KYC独享成品号：新增 Pro 成品号教程，补入 Pro 349元、Max 5x 1357元、Max 20x 2480元及人工交付、1-2 天等待与 QQ 群售后说明；不改原 Codex 规则正文。 |
 | 2026-11-02 | 补入 Day 28“Banked 2/2”重置卡消息与07:27:20北京时间；保留1/2及旧历史，不推定每人数量、资格、有效期或个人到账。 |
 | 2026-11-01 | 补入 Tibo“Banked 1/2”重置卡发放消息与北京时间，区分收到和使用；范围、数量、有效期和个人到账未明确，不改 Day 26 为整体完成。 |
 | 2026-10-31 | 补入 Day 26 关于接下来两天 banked resets 的预告；未核实发放完成，不推定具体资格、数量、到期或个人到账。 |
