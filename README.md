@@ -20,7 +20,8 @@
 | [Codex 用量上限排查](docs/codex-usage-limit.md) | 核对账号、限制、恢复时间与异常提示。 |
 | [ChatGPT Go／Plus 怎么选](docs/chatgpt-go-vs-plus.md) | 按实际任务、功能入口和用量需求比较。 |
 | [ChatGPT Images 2.6：GIF 与 GPT-Image-2.6 指南](docs/chatgpt-images-2-6.md) | 区分 Images 产品功能、Flare／Sunburst API 模型、GIF 用法与计费。资料核对：2026-11-06。 |
-| [GPT-6 Cyber 与 Daybreak Red](docs/gpt-6-cyber-daybreak-red.md) | 说明网络安全用途、Daybreak Red 准入和 API 访问边界；不是 GPT-6.2 Astra 传闻稿。资料核对：2026-11-06。 |
+| [GPT-6 Cyber 与 Daybreak Red](docs/gpt-6-cyber-daybreak-red.md) | 说明网络安全用途、Daybreak Red 准入和 API 访问边界；与 GPT-6.2 Astra／Sol 是不同模型，见下一行专题。资料核对：2026-11-06。 |
+| [GPT-6.2 Astra 与 Sol](docs/gpt-6-2-astra-sol.md) | 说明 Astra 与 Sol 的区别、哪些套餐可在 Work／Codex 使用、Codex 切换方法与 API 价格；普通 Chat 不提供。资料核对：2026-11-18。 |
 
 ## 维护者商品说明（GPT-DUO，核对日：2026-11-16）
 
@@ -168,6 +169,7 @@ Codex 的登录方式影响计费和权限：用 ChatGPT 登录，使用适用�
 
 | 资料核实日期 | 本次整理内容 |
 | --- | --- |
+| 2026-11-18 | 新增 GPT-6.2 Astra／Sol 专题，核对官方发布公告、Work／Codex 准入、Codex 切换与 API 价格；Plus 每 5 小时条数官方未公布，不作推定。不改原 Codex 规则正文。 |
 | 2026-11-16 | 按 GPT-DUO 商品页同步 Claude 免KYC独享成品号：新增 Pro 成品号教程，补入 Pro 349元、Max 5x 1357元、Max 20x 2480元及人工交付、1-2 天等待与 QQ 群售后说明；不改原 Codex 规则正文。 |
 | 2026-11-02 | 补入 Day 28“Banked 2/2”重置卡消息与07:27:20北京时间；保留1/2及旧历史，不推定每人数量、资格、有效期或个人到账。 |
 | 2026-11-01 | 补入 Tibo“Banked 1/2”重置卡发放消息与北京时间，区分收到和使用；范围、数量、有效期和个人到账未明确，不改 Day 26 为整体完成。 |

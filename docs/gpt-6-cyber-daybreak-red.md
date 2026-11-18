@@ -20,7 +20,7 @@ Daybreak 是 OpenAI 的 Trusted Access 计划。GPT-6 Cyber 的模型和 API 使
 
 ## 它与 GPT-6 Astra 是不同的话题
 
-GPT-6 Cyber／Daybreak Red 是网络安全模型及其受限访问计划。本文讨论的不是 GPT-6.2 Astra 发布传闻；Astra 是否存在、型号、发布时间和能力，须等待 OpenAI 官方公告或模型文档确认。不要将 Cyber 的公告、准入或价格挪用成 Astra 的信息。
+GPT-6 Cyber／Daybreak Red 是网络安全模型及其受限访问计划，与 OpenAI 于 2026-11-17（美国时间）正式发布的 GPT-6.2 Astra／Sol 是不同模型；Astra 与 Sol 的用途、准入和价格见 [GPT-6.2 Astra 与 Sol](./gpt-6-2-astra-sol.md)。不要将 Cyber 的公告、准入或价格挪用成 Astra 的信息。
 
 ## 官方来源
 
