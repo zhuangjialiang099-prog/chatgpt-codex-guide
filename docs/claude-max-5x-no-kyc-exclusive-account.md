@@ -4,7 +4,7 @@
 
 ## 适用订单与使用范围
 
-本教程适用于 GPT-DUO Claude Max 5x 免KYC独享成品号。标价 1357元，订阅周期为 1个月（标价核对日：2026年11月16日；购买前请再核对商品页）。该商品由客服人工交付独享成品账号：账号由老外现开现做，付款后需等待 1-2 天，交付的是一个新账号，直接登录使用，不是给买家自己的 Claude 账号充值。下单、查收或售后可加 QQ 群 392778385 咨询。原账号充值订单请看对应商品的办理说明。 [Max 5x 成品号](https://www.gpt-duo.com/products/claude-max-5x-no-kyc-exclusive-account-monthly)
+本教程适用于 GPT-DUO Claude Max 5x 免KYC独享成品号。标价 1357元，订阅周期为 1个月（标价核对日：2026年12月1日；购买前请再核对商品页）。该商品由客服人工交付独享成品账号：账号由老外现开现做，付款后需等待 1-2 天，交付的是一个新账号，直接登录使用，不是给买家自己的 Claude 账号充值。Claude 官方现名 Max（原 Max 5x），本站商品名称不变。下单、查收或售后可加 QQ 群 392778385 咨询。原账号充值订单请看对应商品的办理说明。 [Max 5x 成品号](https://www.gpt-duo.com/products/claude-max-5x-no-kyc-exclusive-account-monthly)
 
 本教程适用于 Claude Code 的终端安装和登录排查。网页、桌面端、手机端、Cowork 及第三方应用的使用范围，以所购商品页和订单说明为准。
 

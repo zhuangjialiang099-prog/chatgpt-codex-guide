@@ -94,4 +94,4 @@ API 按量计费，和 ChatGPT 套餐是两套体系。开通 Plus 或 Pro 不�
 - [OpenAI 发布帖](https://x.com/OpenAI/status/2122750124543926515)
 - [Tibo 转发帖](https://x.com/thsottiaux/status/2122753991000133943)
 
-> 发布日期、模型访问范围和价格可能变化。请以 OpenAI 最新资料和本人账号显示为准。GPT-DUO 的会员办理条件及人民币价格以对应商品页和结算页为准。ChatGPT Plus 菲区月卡为自动发卡，付款后在 [卡密兑换](https://www.gpt-duo.com/redeem) 页面自助兑换；其他 ChatGPT 商品下单后加 QQ 群 392778385 联系客服充值。延伸阅读：[GPT-6.2 Astra／Sol 是什么](https://www.gpt-duo.com/blog/gpt-6-2-astra-sol)。
+> 发布日期、模型访问范围和价格可能变化。请以 OpenAI 最新资料和本人账号显示为准。GPT-DUO 的会员办理条件及人民币价格以对应商品页和结算页为准。ChatGPT Plus 菲区月卡为自动发卡，付款后在 [卡密兑换](https://www.gpt-duo.com/redeem) 页面自助兑换；其他 ChatGPT 充值商品下单后加 QQ 群 392778385 联系客服充值，人工充值通常 6–10 分钟办好。延伸阅读：[GPT-6.2 Astra／Sol 是什么](https://www.gpt-duo.com/blog/gpt-6-2-astra-sol)。
