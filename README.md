@@ -2,11 +2,11 @@
 
 面向个人用户，帮助你在订阅或升级前，先判断需要什么功能、遇到了哪种用量限制，以及等待还是付费更合适。本文以 Codex 使用场景为主；普通 Chat 对话的模型与消息限制须另查对应说明。
 
-文末另附维护者网站 [GPT-DUO](https://www.gpt-duo.com) 的在售商品说明：ChatGPT Plus／Pro 原账号充值（代充）、Claude 免KYC独享成品号、Grok 美区月卡充值，以及 Gemini Pro／Ultra（Google AI Pro／Ultra）iOS 渠道月卡充值的人民币价格、交付方式与售后规则。
+文末另附维护者网站 [GPT-DUO](https://www.gpt-duo.com) 的在售商品说明：ChatGPT Plus／Pro 原账号充值（代充）、Claude 免KYC独享成品号、Grok 美区月卡充值，以及 Gemini Pro／Ultra（Google AI Pro／Ultra）iOS 渠道月卡充值的人民币价格、交付方式与售后规则；另有面向公司和团队的[企业采购](https://www.gpt-duo.com/enterprise)（对公转账、框架协议、发票与批量交付）；企业采购相关说明见下方「企业采购说明」。
 
 **资料核实：2026-10-20。** 功能、价格与开放范围会变化，购买前请重新查看官方原文和本人账号。官方 Codex／ChatGPT 规则仍以本节原核实日期和官方原文为准。
 
-**维护者商品核对：2026-12-01。** ChatGPT、Claude 免KYC独享成品号、Grok、Gemini 在售商品的标价、交付与售后说明已按 GPT-DUO 商品页同步；见下方「维护者商品说明」及对应教程。
+**维护者商品核对：2026-12-04。** ChatGPT、Claude 免KYC独享成品号、Grok、Gemini 在售商品的标价、交付与售后说明已按 GPT-DUO 商品页同步；见下方「维护者商品说明」及对应教程。
 
 **维护者与商业关联：** 本指南由 GPT-Duo（AI DUO）维护。GPT-Duo 同时经营 AI 订阅相关服务；文中的 GPT-Duo 延伸阅读链接属于维护者自有资料，页面含商业商品信息。本仓库是独立维护的中文资料，不是 OpenAI 官方文档。
 
@@ -27,9 +27,9 @@
 
 GPT-DUO 站内选购指南（维护者自有网站，含商品信息）：[Gemini 各档位怎么选？Google AI Pro、Ultra 5x 与 Ultra 20x](https://www.gpt-duo.com/blog/google-ai-plans-how-to-choose) · [Grok 各档位怎么选](https://www.gpt-duo.com/blog/grok-plans-how-to-choose) · [ChatGPT Plus 和 Pro 怎么选](https://www.gpt-duo.com/blog/chatgpt-plus-vs-pro-how-to-choose) · [ChatGPT Plus、Pro 充值多少钱](https://www.gpt-duo.com/blog/chatgpt-recharge-price-guide) · [Claude Pro、Max 5x 和 Max 20x 怎么选](https://www.gpt-duo.com/blog/claude-pro-vs-max-5x-how-to-choose) · [ChatGPT、Claude、Grok、Gemini 怎么选](https://www.gpt-duo.com/blog/chatgpt-claude-grok-how-to-choose)。
 
-## 维护者商品说明（GPT-DUO，核对日：2026-12-01）
+## 维护者商品说明（GPT-DUO，核对日：2026-12-04）
 
-以下为维护者自有网站 GPT-DUO 的在售商品人民币标价与交付、售后规则，应与文中官方美元套餐分开看。价格与条件以 [全部商品](https://www.gpt-duo.com/products) 及对应商品页、结算页为准；完整问答见 [常见问题](https://www.gpt-duo.com/blog/faq)。
+以下为维护者自有网站 GPT-DUO 的在售商品人民币标价与交付、售后规则，应与文中官方美元套餐分开看。价格与条件以 [全部商品价格表](https://www.gpt-duo.com/price)、[全部商品](https://www.gpt-duo.com/products) 及对应商品页、结算页为准；完整问答见 [常见问题](https://www.gpt-duo.com/blog/faq)。
 
 ### ChatGPT Plus／Pro 充值
 
@@ -57,9 +57,9 @@ GPT-DUO 站内选购指南（维护者自有网站，含商品信息）：[Gemin
 | Claude Max 5x 免KYC独享成品号 | 1357元／1个月 | [商品页](https://www.gpt-duo.com/products/claude-max-5x-no-kyc-exclusive-account-monthly) |
 | Claude Max 20x 免KYC独享成品号 | 2480元／1个月 | [商品页](https://www.gpt-duo.com/products/claude-max-20x-no-kyc-exclusive-account-monthly) |
 
-三款均为客服人工交付的新账号：由老外现开现做，付款后需等待 1-2 天，直接登录交付账号使用，不是给买家现有 Claude 账号充值，也不适用人工充值 6–10 分钟的时效。质保首登；一个月订阅周期内掉订阅，按剩余订阅天数比例退款；不质保封号。咨询、查收与售后请加 QQ 群 392778385，不要使用个人 QQ 联系。Claude 官方已改名：Max（原 Max 5x）、Ultra（原 Max 20x），见 [Claude Max／Ultra 改名与用量](docs/claude-max-ultra.md)；本站商品名称不变。
+三款均为客服人工交付的新账号：由老外现开现做，付款后需等待 1-2 天，直接登录交付账号使用，不是给买家现有 Claude 账号充值，也不适用人工充值 6–10 分钟的时效。质保首登；一个月订阅周期内掉订阅，按剩余订阅天数比例退款；不质保封号。付款后加微信 LUOJ-H（备注订单号）联系客服交付；咨询与售后也可加 QQ 群 392778385。Claude 官方已改名：Max（原 Max 5x）、Ultra（原 Max 20x），见 [Claude Max／Ultra 改名与用量](docs/claude-max-ultra.md)；本站商品名称不变。
 
-Claude 原账号充值（如 Claude Pro、Max 5x 月卡代充）与成品号不同：下单后向客服提供 Organization ID 和订单号，可优先联系微信 LUOJ-H，或加入上述 QQ 群；须在北京时间 2026-09-15 前完成注册，并已通过官方 KYC，否则不售后、不退款。具体以对应商品页为准。
+Claude 目前只出售免KYC独享成品号，不为买家原有的 Claude 账号充值；付款后加微信 LUOJ-H（备注订单号）联系客服交付。
 
 ### Grok 美区月卡充值
 
@@ -89,6 +89,33 @@ Claude 原账号充值（如 Claude Pro、Max 5x 月卡代充）与成品号不�
 - 账号封禁不在质保和退款范围内。
 - 其他问题按对应商品说明和核实结果处理，不等于无条件退款。
 - 售后联系：QQ 售后群 392778385、微信 LUOJ-H（客服时间每日 11:00–24:00）；游客可在 [订单查询](https://www.gpt-duo.com/guest/orders) 用下单邮箱和订单密码查单。企业与团队采购见 [企业采购](https://www.gpt-duo.com/enterprise)。
+
+## 企业与团队采购
+
+公司和团队批量采购 ChatGPT、Claude、Grok、Gemini 订阅，可走 GPT-DUO [企业采购](https://www.gpt-duo.com/enterprise)：
+
+- 企业采购 5 个账号起采；支持对公转账、签框架协议；可开具增值税专用发票，需支付 6% 的技术服务费。
+- 批量订单通常 8 小时内交付；ChatGPT、Grok、Gemini 人工充值单个账号通常 6–10 分钟办好。
+- 可提供 ChatGPT Business（原 Team）团队版席位；价格和席位要求加企业采购微信后再详细讨论。
+- 企业采购联系：微信 LUOJ-H（备注「企业采购」）；客服时间每日 11:00–24:00。
+- 在本单订阅周期内掉订阅，经核实按剩余订阅天数比例退款；账号封禁不在质保和退款范围内。
+
+GPT-DUO 是独立的第三方订阅充值服务平台，与 OpenAI、Anthropic、Google、xAI 等官方主体无隶属、授权、代理或合作关系。
+
+
+## 企业采购说明（仓库版本，尚未发布到官网博客）
+
+以下 7 篇说明公司如何采购 ChatGPT、开通 ChatGPT Business、报销入账、配置 Codex 和批量开通 Gemini。它们目前只放在本仓库，官网对应博客地址尚未发布；文中指向 gpt-duo.com 的链接是已上线的企业采购页、价格表、常见问题和分类页。
+
+| 说明 | 内容 |
+| --- | --- |
+| [公司怎么采购 ChatGPT？对公付款、合同与发票流程（2026）](enterprise/01-company-buy-chatgpt-guide.md) | 员工账号批量充值与 ChatGPT Business 两种方案，对公付款、合同与发票流程。 |
+| [ChatGPT Business 和 Plus 怎么选？团队版价格、席位与数据隐私](enterprise/02-chatgpt-business-vs-plus.md) | Business（原 Team）与 Plus 的对比、数据隐私和席位说明。 |
+| [ChatGPT Business 开通流程：从提需求到成员加入工作区](enterprise/03-chatgpt-business-setup-guide.md) | 从提需求、报价、对公付款到成员加入工作区的步骤。 |
+| [AI 订阅怎么报销入账？发票、境外 Invoice、付款凭证的区别](enterprise/04-ai-subscription-invoice-guide.md) | 国内增值税专用发票、境外 Invoice 与付款凭证的区别；企业采购可开具增值税专用发票，需支付 6% 的技术服务费。 |
+| [公司为什么不该批量买成品号、共享号？企业账号风险清单](enterprise/05-company-ai-account-risks.md) | 共享号与归属不清的风险，以及更稳妥的采购方式。 |
+| [研发团队批量开通 Codex：Plus、Pro、Business 怎么配](enterprise/06-team-codex-plan-guide.md) | 按用量和是否集中管理，为研发团队配置 Plus、Pro 或 Business。 |
+| [Gemini（Google AI）企业批量开通指南](enterprise/07-gemini-business-guide.md) | Google AI Pro／Ultra 5x／Ultra 20x 的账号条件与批量开通流程。 |
 
 ## 先用一分钟判断
 
@@ -220,6 +247,7 @@ Codex 的登录方式影响计费和权限：用 ChatGPT 登录，使用适用�
 
 | 资料核实日期 | 本次整理内容 |
 | --- | --- |
+| 2026-12-04 | 新增「企业与团队采购」小节（5 个账号起采、对公转账、签框架协议、可开具增值税专用发票（需支付 6% 的技术服务费）、批量 8 小时内交付、ChatGPT Business 席位）；新增 7 篇企业采购说明（仅本仓库，尚未发布到官网博客）；商品说明加入 [全部商品价格表](https://www.gpt-duo.com/price) 链接；Claude 部分改为只出售免KYC独享成品号，删除已停售的 Claude 原账号充值流程（Organization ID、注册日期与 KYC 条件），交付联系改为付款后加微信 LUOJ-H（备注订单号）；不改原 Codex 规则正文。 |
 | 2026-12-01 | 按 GPT-DUO 商品页同步在售商品说明：补入 ChatGPT Plus／Pro、Grok、Gemini（Google AI Pro／Ultra 5x／Ultra 20x）标价与交付方式，Grok sso 办理要求与 Heavy 暂停办理，统一售后规则（掉订阅按剩余订阅天数比例退款、账号封禁不在质保和退款范围内、人工充值通常 6–10 分钟、Plus 菲区自动发卡、Claude 成品号 1-2 天），新增 Gemini 选档指南链接与 Claude 官方改名说明；不改原 Codex 规则正文。 |
 | 2026-11-25 | 补入 Tibo 面向 ChatGPT Business 团队的 banked reset 与 Fast mode 消息（北京时间02:43:21）；未推定成员资格、个人到账或重置卡有效期。 |
 | 2026-11-18 | 新增 GPT-6.2 Astra／Sol 专题，核对官方发布公告、Work／Codex 准入、Codex 切换与 API 价格；Plus 每 5 小时条数官方未公布，不作推定。不改原 Codex 规则正文。 |
